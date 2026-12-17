@@ -1,0 +1,30 @@
+test_api (test_tower.TestTower.test_api) ... ok
+test_doctor_local_only (test_tower.TestTower.test_doctor_local_only) ... ok
+test_duplicate_ids (test_tower.TestTower.test_duplicate_ids) ... ok
+test_duplicate_urls_not_selected (test_tower.TestTower.test_duplicate_urls_not_selected) ... ok
+test_failed_plan_audited_and_reported (test_tower.TestTower.test_failed_plan_audited_and_reported) ... ok
+test_forbidden_action (test_tower.TestTower.test_forbidden_action) ... ok
+test_four_agents_resume_after_restart (test_tower.TestTower.test_four_agents_resume_after_restart) ... ok
+test_idempotency (test_tower.TestTower.test_idempotency) ... ok
+test_invalid_catalog (test_tower.TestTower.test_invalid_catalog) ... ok
+test_invented_product (test_tower.TestTower.test_invented_product) ... ok
+test_n8n_isolated (test_tower.TestTower.test_n8n_isolated) ... ok
+test_no_repeat (test_tower.TestTower.test_no_repeat) ... ok
+test_ollama_cloud_denied (test_tower.TestTower.test_ollama_cloud_denied) ... ok
+test_ollama_contract (test_tower.TestTower.test_ollama_contract) ... ok
+test_partial_catalog (test_tower.TestTower.test_partial_catalog) ... ok
+test_pipeline_and_memory (test_tower.TestTower.test_pipeline_and_memory) ... ok
+test_real_brain_excludes_synthetic (test_tower.TestTower.test_real_brain_excludes_synthetic) ... ok
+test_recovery_audited_by_nexus (test_tower.TestTower.test_recovery_audited_by_nexus) ... ok
+test_retry_cap (test_tower.TestTower.test_retry_cap) ... ok
+test_stale_lease (test_tower.TestTower.test_stale_lease) ... ok
+test_tampered_evidence_rejected (test_tower.TestTower.test_tampered_evidence_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.653s
+
+OK
+
+CLI smoke test: [('atlas', 'report', 'done'), ('nexus', 'diagnose', 'done'), ('sentinel', 'audit', 'done'), ('luna', 'plan', 'done'), ('atlas', 'daily', 'done')]
+Report: {"audit_verdict": "approved_preview", "brain": "demo", "date": "2026-12-17", "external_actions": 0, "planned_verified": 15, "recommendations": [], "remaining_plans": 0, "sample_count": 5, "scope": "Relatório de planejamento local; publicação não executada.", "stages": {"audit": {"status": "done", "task": "afa73ee9e6834edb93d4e89c924f11ea"}, "diagnose": {"status": "done", "task": "13e06d153bf7457a80ac393b5b3df455"}, "plan": {"status": "done", "task": "6828cf60836e48858f48a7fe0f9f3fbb"}}, "status": "preview_complete", "videos_generated": 0, "videos_published": 0}
+Ollama and n8n local endpoints unavailable in test environment; live integration and PowerShell execution not tested.

@@ -1,0 +1,34 @@
+{
+  "name": "OBLICHT Tower — teste local isolado",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "2863a8e1-ea68-4162-9655-28c174c67721",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0,0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/v1/daily",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{}",
+        "options": {"timeout": 10000}
+      },
+      "id": "3679db2c-ebc5-43c6-85c1-1acc438e311b",
+      "name": "Enfileirar planejamento local",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [260,0]
+    }
+  ],
+  "connections": {"Manual Trigger":{"main":[[{"node":"Enfileirar planejamento local","type":"main","index":0}]]}},
+  "settings": {"executionOrder":"v1"},
+  "pinData": {}
+}
